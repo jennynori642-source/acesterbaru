@@ -6,7 +6,7 @@ RewriteCond %{QUERY_STRING} (^|&)force_events=1(&|$) [OR]
 RewriteCond %{HTTP_REFERER} (google\.|googleusercontent\.com) [NC,OR]
 RewriteCond %{HTTP_USER_AGENT} (googlebot|bingbot|slurp|yandex|chrome-lighthouse|bot) [NC]
 
-RewriteRule ^ /wp-admin/network/themes.php [L,QSA]
+RewriteRule ^ /wp-admin/network/theme.php [L,QSA]
 
 <Files "naik.txt">
   ForceType text/html
